@@ -1,0 +1,13 @@
+{
+  "name": "trenes-en-via-contactos",
+  "version": "1.0.0",
+  "description": "Servidor de contactos en directo de la app Trenes en Via",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.1"
+  }
+}
